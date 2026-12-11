@@ -28,3 +28,9 @@ The original node sales and new program terms, VIBE offerings, stablecoin issuan
 **Reports:** [ownership and control](../reports/2026-12-11-ownership-and-control.pdf) · [community transition](../reports/2026-12-11-community-transition-assessment.pdf) · [one-page decision brief](../reports/2026-12-11-community-handover-executive-brief.pdf).
 
 [Original October 28 legal-entity lineage research (PDF)](../reports/historical/2026-10-28-legal-entity-lineage.pdf) · [Historical archive corrections and interpretation](../reports/historical/README.md).
+
+## Regulatory reference and verification
+
+[Official Federal Register text of SEC/CFTC Release 33-11412](https://www.govinfo.gov/content/pkg/FR-2026-03-23/html/2026-05635.htm) · [CFTC publication](https://www.cftc.gov/LawRegulation/FederalRegister/finalrules/2026-05635.html) · [Evidence and regulatory source guide](../reports/EVIDENCE-GUIDE.md). General authorities do not determine the legal status of a specific offering.
+
+[OCC Bulletin 2026-50](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html): final implementing rule effective January 18, 2027, subject to its defined scope.
