@@ -32,3 +32,5 @@ The [developer hub](https://www.vitruveo.ai/developers) describes HOST, protocol
 ### Development requirement
 
 Publish a canonical versioned client, release notes, checksums, supported build/installation directions, dependency and security patch inventory, and compatibility/activation evidence. Independently test each advertised capability and migration-sensitive change. Keep source history and actual production identity separate.
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
