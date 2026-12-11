@@ -6,6 +6,8 @@ A public resource for VTRU holders, VIBE holders, validators, developers and any
 
 Our purpose is to document what can be independently established, explain the infrastructure in plain language and support constructive development. This is an independent initiative, not an official announcement channel for Vitruveo or the Vertical Foundation.
 
+**[Sources, regulatory authorities and independent verification — start here](reports/EVIDENCE-GUIDE.md)** · [Numbered source register](reports/SOURCES-2026-12-11.md)
+
 ## Six-month independent review — July to December 2026
 
 **[Start with the six-month review](research/SIX-MONTH-REVIEW.md)** — a balanced account of working technology, development progress, outstanding problems and conditions for community control.
@@ -55,7 +57,7 @@ These are independent public assessments, not official legal determinations or a
 | Executive handover brief | [PDF](reports/2026-12-11-community-handover-executive-brief.pdf) · [Text](reports/2026-12-11-community-handover-executive-brief.md) |
 | Who owns what, why, how and when | [PDF](reports/2026-12-11-ownership-and-control.pdf) · [Text](reports/2026-12-11-ownership-and-control.md) |
 
-[Public sources](reports/SOURCES-2026-12-11.md) · **[Public evidence and repair inventory](evidence/public-issue-inventory.md)**
+[Public sources](reports/SOURCES-2026-12-11.md) · [How to independently verify the evidence](reports/EVIDENCE-GUIDE.md) · **[Public evidence and repair inventory](evidence/public-issue-inventory.md)**
 
 Community control is a proposed governance outcome, not an assumption of historical debts. Legal title, issuer obligations, financial responsibilities, operating funds and actual technical authority must be independently established before a transfer. The repair inventory distinguishes observed defects, evidence gaps, historic observations needing retest, and proposals.
 
