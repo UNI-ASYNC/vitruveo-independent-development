@@ -18,3 +18,5 @@ A work program should cover the full infrastructure, not just the number of GitH
 The archived assessments include development ideas, not assigned work or commitments. No promise of funding, time or implementation is made by the maintainer of this independent public library.
 
 For tracking see the [public repair inventory](../evidence/public-issue-inventory.md). Issues should follow evidence, not substitute for it. Each item should identify a reproducible finding and closure condition. Preserve favorable findings and corrections as diligently as adverse ones.
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
