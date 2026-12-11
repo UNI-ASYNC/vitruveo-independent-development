@@ -19,6 +19,10 @@ Our purpose is to document what can be independently established, explain the in
 
 The research recognizes genuine engineering and successful tests. November protocol updates, read-only node pilots, PreTrend's live feed and forward swap, and AI Wars settlement observations are important positive findings. Support for continued technical development is separate from acceptance of a community handover.
 
+## Historical report library
+
+**[Read the historical original PDFs, publication notes and archived Director's Office reports](reports/historical/README.md).** The October 27 detailed assessment and October 28 legal-entity lineage analysis are available in their original form. Historical estimates are clearly identified and linked to later corrections. The remaining original PDFs have not passed full publication clearance; the disposition record explains their status.
+
 ## Public research library — start here
 
 **[Read the complete subject index for this release](research/README.md)**

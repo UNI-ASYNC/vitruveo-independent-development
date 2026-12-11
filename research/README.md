@@ -8,6 +8,10 @@
 
 Dedicated overview pages: [Vitruveo blockchain](12-blockchain-overview.md) · [Node operators](13-node-operators.md) · [PreTrend exploratory launch test](14-pretrend-test-report.md).
 
+## Original historical reports and public editions
+
+[Historical report library and publication register](../reports/historical/README.md). Read original dated assessments with the December corrections; valuation figures are estimates, not audited values.
+
 ## Read by subject
 
 | Subject | Research |

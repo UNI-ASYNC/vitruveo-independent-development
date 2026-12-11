@@ -6,7 +6,7 @@ The [Foundation site](https://www.verticalfoundation.net/) states that it funds 
 
 The public GitHub organization contains the protocol source. A source license, the GitHub owner field, a deployed contract administrator, a validator signer and beneficial corporate ownership are different facts. Public access is not proof of production access or independent control.
 
-Historical ownership research examined BVI entity lineage, including the name VTRU (BVI) PVT LTD. No certified current company register, executed IP assignment or signed transfer instrument was established in the reviewed material. Use the [official BVI corporate records service](https://www.bvifsc.vg/public-search) and original agreements. No conclusion assigning every asset to a particular individual is justified.
+Historical ownership research examined BVI entity lineage, including the historically reported name VTRU (BVI) PTE LTD (the spelling used in the January–February 2024 issuer representations discussed in the October research). This corrects the different spelling used in the earlier December summary. No certified current company register, executed IP assignment or signed transfer instrument was established in the reviewed material. Use the [official BVI corporate records service](https://www.bvifsc.vg/public-search) and original agreements. No conclusion assigning every asset to a particular individual is justified.
 
 ## Handover: six conditions
 
@@ -26,3 +26,5 @@ The [SEC/CFTC interpretive release 33-11412](https://www.sec.gov/rule-release/33
 The original node sales and new program terms, VIBE offerings, stablecoin issuance and commercial market operation must be reviewed on their actual facts. No court, regulator or independent counsel determination concerning these specific offerings is asserted.
 
 **Reports:** [ownership and control](../reports/2026-12-11-ownership-and-control.pdf) · [community transition](../reports/2026-12-11-community-transition-assessment.pdf) · [one-page decision brief](../reports/2026-12-11-community-handover-executive-brief.pdf).
+
+[Original October 28 legal-entity lineage research (PDF)](../reports/historical/2026-10-28-legal-entity-lineage.pdf) · [Historical archive corrections and interpretation](../reports/historical/README.md).
