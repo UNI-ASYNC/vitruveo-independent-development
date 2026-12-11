@@ -17,3 +17,5 @@ The February–June supply inquiry could not reconcile native supply or historic
 This is a dated methodological and aggregate summary, not a public release of the private transaction-tracing archive or personal wallet histories. The original receipts and validation files remain preserved privately. To independently reproduce a market-wide window, select the project's published token/pool registry, check chain ID and canonical blocks, collect ERC-20 logs with known-receipt controls, distinguish tokens/decimals and mint/burn semantics, and report unavailable data explicitly. Do not infer identity or intent from wallet activity.
 
 Public references: [BNB Smart Chain explorer](https://bscscan.com) and [Vitruveo explorer](https://explorer.vitruveo.ai).
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
