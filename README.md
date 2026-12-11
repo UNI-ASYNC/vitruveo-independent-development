@@ -6,6 +6,28 @@ A public resource for VTRU holders, VIBE holders, validators, developers and any
 
 Our purpose is to document what can be independently established, explain the infrastructure in plain language and support constructive development. This is an independent initiative, not an official announcement channel for Vitruveo or the Vertical Foundation.
 
+## Public research library — start here
+
+**[Read the complete subject index for this release](research/README.md)**
+
+The public library consolidates reviewed findings from historical independent research and December 11 source and on-chain rechecks. It distinguishes facts, historical observations, published representations, evidence gaps and proposals. It is not a raw disclosure of private archives or a claim that every archived file has been individually verified.
+
+| Subject | Open research |
+| --- | --- |
+| V1 / V2 history, migration and asset preservation | [Chain history](research/01-chain-history.md) |
+| Protocol, HOST, precompiles, subsequent fixes and releases | [Protocol and releases](research/02-protocol-and-releases.md) |
+| Validators, node packages, rewards and independent operations | [Validators and nodes](research/03-validators-and-nodes.md) |
+| VIBE ERC-721 NFTs, smart-contract distributions and staking | [VIBE and staking](research/04-vibe-and-staking.md) |
+| Supply, Scope, bridge and stablecoin accounting | [Supply and Scope](research/05-supply-bridges-scope.md) |
+| Exhibit, original artwork, Creator Vaults and NFT continuity | [Artwork and NFTs](research/06-artwork-and-nfts.md) |
+| PreTrend and AI Wars | [Applications and settlement evidence](research/07-ecosystem-applications.md) |
+| Ownership, governance, regulatory and liability questions | [Ownership and handover](research/08-ownership-and-handover.md) |
+| Historical trading research and limitations | [Bounded trading observations](research/09-historical-trading.md) |
+| Technical repair and independent development requirements | [Development priorities](research/10-development-priorities.md) |
+| Corrections and publication coverage | [Correction register](research/11-corrections-and-coverage.md) |
+
+**Important updates:** November 11–12 protocol source changes were confirmed; VIBE's ERC-721 interface was rechecked; the AI Wars settlement example was retrieved again. Older assessments remain dated records, not blanket descriptions of the present network.
+
 ## Community transition and public development report — 11 December 2026
 
 These are independent public assessments, not official legal determinations or announcements of an agreed transfer. The original private leadership papers remain private. The public editions correct the historical node-price framing and distinguish documented arrangements from matters requiring verification.

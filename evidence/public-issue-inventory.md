@@ -29,3 +29,7 @@
 One record per independently reproducible issue. Include affected surface, source URL or commit/block, date, expected/actual behavior, safe reproduction, proposed repair, accountable maintainer (only if confirmed), and acceptance test. Distinguish evidence gaps and proposals from proven defects. No unverified issue total, debt amount, personal allegations, keys or confidential reports. Use private disclosure for security-sensitive findings. Close only after current retest and documented evidence.
 
 See [publication standards](../PUBLICATION-STANDARDS.md).
+
+## December 11 follow-up — research library
+
+See [the consolidated public research library](../research/README.md). VTR-003 and VTR-010: [November source updates](../research/02-protocol-and-releases.md) are now confirmed, but deployment parity and regression closure remain unverified. VTR-006: [VIBE ERC-721 identity confirmed](../research/04-vibe-and-staking.md); existing staking and distributions must be treated as operating contract programs, not assumed missing functionality. VTR-008: [Scope public source observations](../research/05-supply-bridges-scope.md) include the supply constant, address response handling and disclosed Reflect transfer. Historical website defects require fresh retest. The ten initial workstreams are not a comprehensive issue count.
