@@ -1,5 +1,7 @@
 # 03 — Validators, commercial node packages and independent operation
 
+**[Read the dedicated node-operator progress and practical operating requirements page](13-node-operators.md).** The November ARM64 and Linode experiments represent positive independent operating progress within their tested limits.
+
 ## Dated published program
 
 The [November 24 independent validator report](https://github.com/UNI-ASYNC/vitruveo-validator-report) records public terms and citations. The [November 3 review of the validator page](https://www.verticalfoundation.net/validators/) recorded a commercial grid of 100 slots: 25 claimed/active, 10 reserved and 65 open. These numbers are historical. The page's commercial active status means fully paid, not proven online or signing.

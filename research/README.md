@@ -2,6 +2,12 @@
 
 **Independent research consolidated 11 December 2026.** The purpose is to make the evidence useful to holders, node operators, developers and prospective community stewards. This is not an official Vitruveo or Vertical Foundation statement, security audit, legal opinion, or request for funds.
 
+## Six-month review — start here
+
+[July–December 2026 independent review](SIX-MONTH-REVIEW.md): positive results, corrections, development priorities and governance questions in one place.
+
+Dedicated overview pages: [Vitruveo blockchain](12-blockchain-overview.md) · [Node operators](13-node-operators.md) · [PreTrend exploratory launch test](14-pretrend-test-report.md).
+
 ## Read by subject
 
 | Subject | Research |

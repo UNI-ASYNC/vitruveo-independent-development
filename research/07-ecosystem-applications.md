@@ -2,6 +2,9 @@
 
 ## PreTrend
 
+**[Read the full positive November 9 exploratory launch test report](14-pretrend-test-report.md).** Five website endpoints and ten short feed-health checks succeeded, market windows advanced, wallet connection worked, and the forward swap produced the reported 0.990 VUSD post-swap balance. The destination receipt was independently retrieved again on December 11. The full paid-market settlement and reverse redemption were not tested in this session.
+
+
 The [public protocol description](https://www.pretrend.ai/protocol/) was retrieved December 11 and redirects to the main site. It describes a statistical precompile in the Vitruveo client, off-chain feed collection and notary services operated by PreTrend, market contracts, VUSD and bridge services. PreTrend describes itself as running the marketplace and the Foundation as its developer. This is a documented separation between base infrastructure and application operation, not independent verification of every service, result, reserve or license.
 
 A November 9 exploratory test recorded working public pages, a short successful feed-health sample, active display data and an observed forward swap outcome. Some market functionality was then described as under development. This is a dated test observation, not an assurance of present availability, oracle fairness or reverse redemption. The full private launch-test material and participant details are not published. Test current layout, quote clarity, live data, settlement and permitted access independently.

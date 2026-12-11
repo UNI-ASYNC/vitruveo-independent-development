@@ -6,6 +6,19 @@ A public resource for VTRU holders, VIBE holders, validators, developers and any
 
 Our purpose is to document what can be independently established, explain the infrastructure in plain language and support constructive development. This is an independent initiative, not an official announcement channel for Vitruveo or the Vertical Foundation.
 
+## Six-month independent review — July to December 2026
+
+**[Start with the six-month review](research/SIX-MONTH-REVIEW.md)** — a balanced account of working technology, development progress, outstanding problems and conditions for community control.
+
+| Main areas | Read |
+|---|---|
+| Vitruveo blockchain | [Technology and operating evidence](research/12-blockchain-overview.md) |
+| Independent node operators | [Practical progress and requirements](research/13-node-operators.md) |
+| PreTrend | [Positive exploratory test report](research/14-pretrend-test-report.md) |
+| AI Wars | [On-chain settlement evidence](research/07-ecosystem-applications.md#ai-wars-trends--important-correction) |
+
+The research recognizes genuine engineering and successful tests. November protocol updates, read-only node pilots, PreTrend's live feed and forward swap, and AI Wars settlement observations are important positive findings. Support for continued technical development is separate from acceptance of a community handover.
+
 ## Public research library — start here
 
 **[Read the complete subject index for this release](research/README.md)**
