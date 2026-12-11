@@ -40,3 +40,5 @@ Without those records, neither complete preservation nor deliberate removal is e
 ## Reproduce the fresh checks
 
 Use [RPC](https://rpc.vitruveo.ai), chain ID via `eth_chainId`, block zero and one via `eth_getBlockByNumber`, and `eth_blockNumber`. See [the December evidence receipt](../evidence/public-issue-inventory.md) and [the separate historical review](https://github.com/UNI-ASYNC/vitruveo-v1-v2-history). For old state, use verified archive access and Merkle-proof checking against the correct genesis state root. Standard consensus reference: [EIP-225](https://eips.ethereum.org/EIPS/eip-225).
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
