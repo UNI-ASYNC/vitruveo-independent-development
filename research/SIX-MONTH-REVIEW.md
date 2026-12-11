@@ -48,3 +48,11 @@ Support the technology and genuine community governance while keeping financial 
 ## Limits
 
 The underlying private repositories remain preserved. Selected research reports and public evidence have been reviewed; not every archived file, test or deployment has been independently revalidated. Positive outcomes describe the tested scope and date, not guarantees of present availability, returns, legal compliance or security. Corrections are welcome.
+
+## References and independent verification
+
+- [Primary sources and evidence guide](../reports/EVIDENCE-GUIDE.md) — links each major technical or regulatory question to evidence and its limitations.
+- [November protocol revision comparison](https://github.com/Vitruveo/vitruveo-protocol/compare/ba0ef28d9844b84cd114b638b541c241af33e345...670a2a1edaaa6e83e845947cc96ac564fca39f0e).
+- [December read-only evidence and repair inventory](../evidence/public-issue-inventory.md).
+- [Historical report library](../reports/historical/README.md) and [correction register](11-corrections-and-coverage.md).
+- [SEC/CFTC interpretation, official Federal Register text](https://www.govinfo.gov/content/pkg/FR-2026-03-23/html/2026-05635.htm) and [OCC final stablecoin rule](https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html) — general regulatory authorities, not project-specific determinations.
