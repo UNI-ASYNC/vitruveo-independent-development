@@ -37,3 +37,5 @@ Publish a supported node role matrix, hardware and operating-system baseline, gu
 These are proposals, not new official requirements. Existing technical assistance, deployments and participant identities remain private. No signing credentials or access to live operator systems is requested.
 
 **Sources:** [Validator and hardware review](https://github.com/UNI-ASYNC/vitruveo-validator-report) · [Foundation validators](https://www.verticalfoundation.net/validators/) · [Clique source](https://github.com/Vitruveo/vitruveo-protocol/blob/670a2a1edaaa6e83e845947cc96ac564fca39f0e/consensus/clique/clique.go) · [Historical 2023 validator/DAO description](https://vitruveochain.medium.com/nearing-the-launch-of-mainnet-rc-1-vitruveos-testament-to-trust-and-transparency-20c31ec58061).
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
