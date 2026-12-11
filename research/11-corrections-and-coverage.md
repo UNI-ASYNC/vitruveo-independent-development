@@ -25,3 +25,5 @@ This release consolidates the reviewed subject indexes, selected original execut
 The original private reports, confidential discussions, personal wallet-level investigations, unsupported allegations, valuation forecasts and detailed undisclosed security findings are not copied. Additional factual material may be published once individually verified, redacted where appropriate, and linked to reproducible evidence. Private reports and data remain unchanged.
 
 **Public corrections are welcome.** Evidence gaps are not proof of misconduct. A historical defect does not remain current by default, and a repair commit does not prove live deployment.
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
