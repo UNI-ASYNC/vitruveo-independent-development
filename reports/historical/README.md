@@ -20,22 +20,34 @@ These two PDFs are byte-for-byte copies of the inspected original files. The pub
 - AI Wars' November settlement observations and V1/V2 provenance findings also supersede portions of older assessments. See the [correction register](../../research/11-corrections-and-coverage.md).
 - No valuation is a certified appraisal, observed sale price, audited historical spending, debt figure, token price forecast, fundraising recommendation or guarantee of realizable value. The October model describes the cost to recreate observable software at assumed US professional rates and a hypothetical transferable asset indication. Actual transferability, legal title, deployment, and market value remain unverified.
 
+## Edited historical public editions
+
+The remaining non-valuation research is available in separate, readable public text editions. The originals remain private. These editions preserve dated findings, later corrections and explicit evidence limits; they are not reproductions of the original PDF layouts.
+
+| Original report date | Public edition |
+|---|---|
+| September 19 | [Remediation status](2026-09-19-remediation-public-edition.md) |
+| October 28 | [Legal identity, operational control and economic rights](2026-10-28-ownership-visual-public-edition.md) |
+| October 30 | [VTRU liquidity, supply and V1/V2 continuity investigation](2026-10-30-chain-investigation-public-edition.md) |
+
+No additional valuation reports or comparative valuation charts are included in this public release. The five withheld valuation documents remain private.
+
 ## Original-file disposition
 
-Ten historical PDFs were identified in the private source archive. Only the two listed above have passed the full-document publication checkpoint in this release; they were inspected as complete PDF files, matched to the original Git blob hashes, and checked for embedded attachments and page layout. The other eight are retained privately. No claim is made that their entire visual and textual contents have been cleared.
+Ten historical PDFs were identified in the private source archive. Only the two listed above have passed the full-document publication checkpoint in this release; they were inspected as complete PDF files, matched to the original Git blob hashes, and checked for embedded attachments and page layout. The other eight original PDFs are retained privately. The three non-valuation subjects have separate edited text editions; no claim is made that the original PDF layouts, embedded content or complete visual contents have been cleared.
 
 | Historical original | Disposition |
 |---|---|
 | September 19 remediation status report | Retained; [dated public remediation edition](2026-09-19-remediation-public-edition.md) records findings at a non-sensitive level and November corrections. Do not release detailed unresolved security material unchanged. |
-| October 27 Grok independent assessment | Historical AI-generated valuation; text reviewed in part; hold original pending full visual/content clearance. |
-| October 27 current-state replacement-cost assessment | Explicit draft/illustrative model; text reviewed; hold original pending full visual/content clearance. |
+| October 27 Grok independent assessment | Excluded from further public release; retained privately. |
+| October 27 current-state replacement-cost assessment | Excluded from further public release; retained privately. |
 | October 27 detailed independent assessment | **Original released** with historical estimate warning above. |
-| October 27 three-report comparison charts | Hold pending full chart and source review. |
-| October 27 replacement-cost visual comparison | Hold pending full chart and source review. |
-| October 27 replacement-value visual briefing | Historical comparison estimates; hold pending full visual/content review. |
+| October 27 three-report comparison charts | Excluded from further public release; retained privately. |
+| October 27 replacement-cost visual comparison | Excluded from further public release; retained privately. |
+| October 27 replacement-value visual briefing | Excluded from further public release; retained privately. |
 | October 28 legal-entity lineage analysis | **Original released** with historical legal/evidence limitations above. |
-| October 30 final VTRU investigation executive report | Private wallet-level investigation; retain original. [Public bounded findings](../../research/09-historical-trading.md) and [supply reconciliation](../../research/05-supply-bridges-scope.md) avoid personal attribution and unsupported conclusions. |
-| October 28 visual ownership report | Private executive visual companion; hold original pending full visual/content clearance. The underlying legal report is released above. |
+| October 30 final VTRU investigation executive report | Private wallet-level investigation; retain original. [Edited public investigation report](2026-10-30-chain-investigation-public-edition.md). [Public bounded findings](../../research/09-historical-trading.md) and [supply reconciliation](../../research/05-supply-bridges-scope.md) avoid personal attribution and unsupported conclusions. |
+| October 28 visual ownership report | Private executive visual companion; original retained. [Edited public ownership report](2026-10-28-ownership-visual-public-edition.md). The underlying legal report is released above. |
 
 The original private records remain unchanged. This status table is a publication record, not a declaration that withheld reports are false, unsafe or improper.
 
