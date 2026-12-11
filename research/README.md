@@ -2,6 +2,8 @@
 
 **Independent research consolidated 11 December 2026.** The purpose is to make the evidence useful to holders, node operators, developers and prospective community stewards. This is not an official Vitruveo or Vertical Foundation statement, security audit, legal opinion, or request for funds.
 
+**[Evidence and regulatory source guide](../reports/EVIDENCE-GUIDE.md)** · [Numbered source register](../reports/SOURCES-2026-12-11.md)
+
 ## Six-month review — start here
 
 [July–December 2026 independent review](SIX-MONTH-REVIEW.md): positive results, corrections, development priorities and governance questions in one place.
