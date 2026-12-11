@@ -37,3 +37,7 @@ November 4 research identified V5 with Won/Refunded rather than the older Claime
 Functional gaming NFTs, prediction-market contracts and blockchain infrastructure are different activities. The applicable gaming, consumer, commodities and securities analysis depends on each actual offering, jurisdiction, monetary prize and economic right. A public chain cannot be assumed responsible for an application operator's obligations merely because contracts run there.
 
 Sources: [AI Wars](https://www.epicaiwars.com/) · [PreTrend](https://www.pretrend.ai/) · [SEC/CFTC interpretation](https://www.sec.gov/rule-release/33-11412).
+
+## Regulatory reference and verification
+
+[Official Federal Register text of SEC/CFTC Release 33-11412](https://www.govinfo.gov/content/pkg/FR-2026-03-23/html/2026-05635.htm) · [CFTC publication](https://www.cftc.gov/LawRegulation/FederalRegister/finalrules/2026-05635.html) · [Evidence and regulatory source guide](../reports/EVIDENCE-GUIDE.md). General authorities do not determine the legal status of a specific offering.
