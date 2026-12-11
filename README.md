@@ -6,6 +6,20 @@ A public resource for VTRU holders, VIBE holders, validators, developers and any
 
 Our purpose is to document what can be independently established, explain the infrastructure in plain language and support constructive development. This is an independent initiative, not an official announcement channel for Vitruveo or the Vertical Foundation.
 
+## Community transition and public development report — 11 December 2026
+
+These are independent public assessments, not official legal determinations or announcements of an agreed transfer. The original private leadership papers remain private. The public editions correct the historical node-price framing and distinguish documented arrangements from matters requiring verification.
+
+| Report | Read |
+| --- | --- |
+| Community transition assessment | [PDF](reports/2026-12-11-community-transition-assessment.pdf) · [Text](reports/2026-12-11-community-transition-assessment.md) |
+| Executive handover brief | [PDF](reports/2026-12-11-community-handover-executive-brief.pdf) · [Text](reports/2026-12-11-community-handover-executive-brief.md) |
+| Who owns what, why, how and when | [PDF](reports/2026-12-11-ownership-and-control.pdf) · [Text](reports/2026-12-11-ownership-and-control.md) |
+
+[Public sources](reports/SOURCES-2026-12-11.md) · **[Public evidence and repair inventory](evidence/public-issue-inventory.md)**
+
+Community control is a proposed governance outcome, not an assumption of historical debts. Legal title, issuer obligations, financial responsibilities, operating funds and actual technical authority must be independently established before a transfer. The repair inventory distinguishes observed defects, evidence gaps, historic observations needing retest, and proposals.
+
 ## What we can verify
 
 | Subject | Evidence |
