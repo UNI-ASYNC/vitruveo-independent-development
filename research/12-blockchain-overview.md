@@ -19,3 +19,5 @@ The historical V1-to-V2 state import is partly established; full transaction his
 Vitruveo's protocol-level computational capabilities and programmable application services are worth developing. Prioritize stable, reproducible infrastructure and independently tested developer interfaces over simply expanding the product list. This is an independent recommendation, not an official roadmap or a claim of completed work.
 
 **Evidence:** [Chain history](01-chain-history.md) · [Protocol and releases](02-protocol-and-releases.md) · [Read-only receipt](../evidence/public-issue-inventory.md) · [VIBE and staking](04-vibe-and-staking.md) · [PreTrend](14-pretrend-test-report.md) · [Node operators](13-node-operators.md).
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
