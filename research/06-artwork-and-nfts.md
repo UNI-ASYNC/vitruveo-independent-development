@@ -21,3 +21,5 @@ Retain V1 and media evidence with permission and verified backups; do not expose
 A bounded October 29 cross-chain ERC-721 investigation verified native-chain NFT transfer receipts and subsequent ownership checks in its sampled scope. Native and BNB-chain NFTs with matching contract address strings and token IDs are **separate chain-specific assets**. This is a useful technical finding; it does not prove redemption, common human ownership or wrongdoing. Individual wallet trails and attribution are not published here.
 
 See [chain-history research](01-chain-history.md), [historical V1/V2 review](https://github.com/UNI-ASYNC/vitruveo-v1-v2-history) and [Vitruveo explorer](https://explorer.vitruveo.ai).
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
