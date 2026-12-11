@@ -35,3 +35,5 @@ Independent operators have demonstrated useful progress. Their efforts should no
 These are development recommendations, not commitments by individual operators or a claim that these functions are entirely absent.
 
 **Sources:** [November 24 validator and node review](https://github.com/UNI-ASYNC/vitruveo-validator-report) · [Published hardware and pilot comparison](https://github.com/UNI-ASYNC/vitruveo-validator-report/blob/main/hardware-comparison.md) · [Current protocol source](https://github.com/Vitruveo/vitruveo-protocol) · [Published validator terms](https://www.verticalfoundation.net/validators/). See also [commercial terms and roles](03-validators-and-nodes.md) and [V1 preservation](01-chain-history.md).
+
+**Further verification:** [Evidence and independent verification guide](../reports/EVIDENCE-GUIDE.md) · [Numbered public source register](../reports/SOURCES-2026-12-11.md). Sources retain their original observation dates and limitations; private historical records are not a complete public evidence export.
