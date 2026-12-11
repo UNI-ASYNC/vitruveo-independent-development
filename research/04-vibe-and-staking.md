@@ -32,3 +32,7 @@ The [SEC/CFTC March 17 interpretive release](https://www.sec.gov/rule-release/33
 Independent validator operation, protocol staking and commercial reward contracts must be analyzed separately. Identify the accountable issuer, original offering terms, continuing obligations and applicable registrations or exemptions. A transfer of blockchain governance alone does not solve them.
 
 **Reproduction:** use read-only ERC-721 interface, name, symbol and totalSupply calls against the address above via [RPC](https://rpc.vitruveo.ai). Record the block for any future financial reconciliation. No wallet connection or transaction is required.
+
+## Regulatory reference and verification
+
+[Official Federal Register text of SEC/CFTC Release 33-11412](https://www.govinfo.gov/content/pkg/FR-2026-03-23/html/2026-05635.htm) · [CFTC publication](https://www.cftc.gov/LawRegulation/FederalRegister/finalrules/2026-05635.html) · [Evidence and regulatory source guide](../reports/EVIDENCE-GUIDE.md). General authorities do not determine the legal status of a specific offering.
