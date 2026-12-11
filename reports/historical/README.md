@@ -2,6 +2,8 @@
 
 **Review checkpoint: December 11, 2026.** This archive preserves historical research and clearly distinguishes public-source observations from assumptions, estimates, proposals and unresolved questions. Read the [six-month review](../../research/SIX-MONTH-REVIEW.md) first for corrections and more recent evidence.
 
+[Evidence and regulatory source guide](../EVIDENCE-GUIDE.md) · [Numbered source register](../SOURCES-2026-12-11.md). Historical PDFs retain their original references; consult the edited text and corrections for current links.
+
 ## Full original PDFs released
 
 | Date | Original document | Interpretation |
